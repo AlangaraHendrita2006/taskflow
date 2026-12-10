@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | Login</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <main class="auth-card">
+    <a class="brand" href="login.html">TaskFlow</a>
+    <h1>Welcome back</h1>
+    <p class="muted">Login to manage your tasks.</p>
+    <form id="loginForm">
+      <label for="email">Email</label>
+      <input id="email" type="email" autocomplete="email" required>
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="current-password" required>
+      <button class="btn" type="submit">Login</button>
+      <p id="message" class="message" aria-live="polite"></p>
+    </form>
+    <p class="switch-link">Don't have an account? <a href="register.html">Register</a></p>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>

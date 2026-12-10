@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <div>
+        <h1>TaskFlow</h1>
+        <p>Organize your day. Achieve your goals.</p>
+      </div>
+      <div class="user-area">
+        <span id="welcomeUser">Welcome</span>
+        <button id="logoutBtn" class="btn btn-outline">Logout</button>
+      </div>
+    </header>
+
+    <section class="task-input panel">
+      <input id="taskInput" type="text" maxlength="200" placeholder="Enter your task...">
+      <button id="addTaskBtn" class="btn btn-primary">+ Add Task</button>
+    </section>
+
+    <section class="task-summary">
+      <article class="summary-card"><span>Total Tasks</span><strong id="totalTasks">0</strong></article>
+      <article class="summary-card"><span>Pending</span><strong id="pendingTasks">0</strong></article>
+      <article class="summary-card"><span>Completed</span><strong id="completedTasks">0</strong></article>
+    </section>
+
+    <section class="task-section panel">
+      <div class="section-heading">
+        <h2>My Tasks</h2>
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="pending">Pending</button>
+          <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+      </div>
+      <ul id="taskList"></ul>
+      <p id="emptyMessage" class="empty-message">No tasks yet. Add your first task!</p>
+    </section>
+    <footer>© 2026 TaskFlow. All rights reserved.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

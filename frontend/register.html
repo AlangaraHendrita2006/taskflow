@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | Register</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <main class="auth-card">
+    <a class="brand" href="login.html">TaskFlow</a>
+    <h1>Create account</h1>
+    <p class="muted">Start organizing your day.</p>
+    <form id="registerForm">
+      <label for="username">Username</label>
+      <input id="username" type="text" maxlength="40" autocomplete="username" required>
+      <label for="email">Email</label>
+      <input id="email" type="email" autocomplete="email" required>
+      <label for="password">Password</label>
+      <input id="password" type="password" minlength="8" autocomplete="new-password" required>
+      <button class="btn" type="submit">Create account</button>
+      <p id="message" class="message" aria-live="polite"></p>
+    </form>
+    <p class="switch-link">Already registered? <a href="login.html">Login</a></p>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>

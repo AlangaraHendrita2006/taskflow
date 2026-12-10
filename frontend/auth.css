@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; place-items: center;
+  padding: 20px; font-family: Arial, sans-serif; background: #f4f6fb; color: #20243a;
+}
+.auth-card {
+  width: min(420px, 100%); background: white; padding: 36px;
+  border-radius: 18px; box-shadow: 0 12px 40px rgba(35,45,90,.10);
+}
+.brand { color: #555fe0; font-weight: 800; font-size: 25px; text-decoration: none; }
+h1 { margin: 24px 0 8px; font-size: 27px; }
+.muted, .switch-link { color: #7a8094; }
+form { display: flex; flex-direction: column; margin-top: 25px; }
+label { margin: 13px 0 7px; font-size: 14px; font-weight: 600; }
+input { border: 1px solid #dce0ed; border-radius: 9px; padding: 13px; font-size: 15px; }
+input:focus { outline: none; border-color: #555fe0; }
+.btn { margin-top: 22px; border: 0; border-radius: 9px; padding: 14px; background: #555fe0; color: white; font-size: 15px; font-weight: 700; cursor: pointer; }
+.switch-link { margin-top: 24px; font-size: 14px; text-align: center; }
+.switch-link a { color: #555fe0; font-weight: 700; text-decoration: none; }
+.message { min-height: 18px; font-size: 13px; }
+.error { color: #c03939; }
+.success { color: #16834b; }
